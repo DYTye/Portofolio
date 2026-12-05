@@ -1,44 +1,167 @@
+<div class="w-full text-amber-100 overflow-hidden">
 
-<div class="h-screen w-full flex items-center justify-center flex-col -mt-16 text-amber-100">
-  <div class="swiper swiper-project mySwiper w-full h-full rounded-xl relative ">
-    <div class="swiper-wrapper bg-[#212326]/50 backdrop-blur-sm">
-      <div class="swiper-slide w-full h-full ">
-        <img src="art1.webp" class="object-cover w-full h-full" loading="lazy" />
+  <!-- HERO SECTION -->
+  <section class="relative w-full h-screen max-h-screen overflow-hidden flex items-center justify-center -mt-16">
+
+    <!-- Background Swiper -->
+    <div class="swiper swiper-project absolute inset-0 w-full h-full rounded-xl overflow-hidden">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <img src="art1.webp" alt="Sketch artwork 1" class="w-full h-full object-cover" loading="lazy" />
+        </div>
+
+        <div class="swiper-slide">
+          <img src="art2.webp" alt="Sketch artwork 2" class="w-full h-full object-cover" loading="lazy" />
+        </div>
+
+        <div class="swiper-slide">
+          <img src="art3.webp" alt="Sketch artwork 3" class="w-full h-full object-cover" loading="lazy" />
+        </div>
       </div>
-      <div class="swiper-slide w-full h-full ">
-        <img src="art2.webp" class="object-cover w-full h-full" loading="lazy" />
-      </div>
-      <div class="swiper-slide w-full h-full ">
-        <img src="art3.webp" class="object-cover w-full h-full" loading="lazy" />
-      </div>
+
+      <!-- Navigation -->
+      <div class="swiper-pagination !bottom-8"></div>
+      <div class="swiper-button-next !text-white !right-5"></div>
+      <div class="swiper-button-prev !text-white !left-5"></div>
     </div>
 
-    <!-- Navigasi -->
-    <div class="swiper-pagination"></div>
-    <div class="swiper-button-next !text-white"></div>
-    <div class="swiper-button-prev !text-white"></div>
-  </div>
-  <div class="absolute w-full h-screen flex items-center justify-center flex-col z-30 pb-10 bg-[#212326]/50 backdrop-blur-sm rounded-xl">
-    <div class="text-center my-3 font-bold text-5xl">
-      <h1 class="italic underline underline-offset-2">Sketch</h1>
-    </div>
-    <p class="text-sm mx-auto max-w-xs lg:max-w-xl italic text-center mb-5">
-      "I only ever draw up to the sketch because I feel all my
-      feelings and emotions are already poured into it. That’s enough to make me
-      feel satisfied. I don't need colors or extra details because, for me,
-      enough is enough."
-    </p>
-  </div>
-</div>
+    <!-- Overlay -->
+    <div class="absolute inset-0 z-10 bg-gradient-to-b from-[#212326]/50 via-[#212326]/75 to-[#212326]"></div>
 
-<div class="max-w-xl lg:max-w-6xl h-full text-start grid grid-cols-1 lg:grid-cols-3 gap-4 m-5 rounded-md z-40 mx-auto">
-  <div class="w-full h-full aspect-square">
-    <img src="art1.webp" class="w-full h-full object-cover" loading="lazy" />
-  </div>
-  <div class="w-full h-full aspect-square">
-    <img src="art2.webp" class="w-full h-full object-cover" loading="lazy" />
-  </div>
-  <div class="w-full h-full aspect-square">
-    <img src="art3.webp" class="w-full h-full object-cover" loading="lazy" />
-  </div>
+    <!-- Hero Content -->
+    <div class="relative z-20 max-w-2xl px-7 text-center flex flex-col items-center">
+
+      <span class="art-label text-[#D23B7B] text-[10px] sm:text-xs font-bold tracking-[0.4em] uppercase mb-5">
+        Personal Art Gallery / 01
+      </span>
+
+      <h1 class="art-title text-6xl sm:text-7xl lg:text-8xl font-black italic tracking-tight">
+        Sketch<span class="text-[#D23B7B]">.</span>
+      </h1>
+
+      <div class="w-16 h-[2px] bg-[#D23B7B] my-6"></div>
+
+      <p class="art-quote text-sm sm:text-base leading-relaxed text-amber-100/70 italic max-w-lg">
+        "I only ever draw up to the sketch because I feel all my
+        feelings and emotions are already poured into it. That’s enough
+        to make me feel satisfied. I don't need colors or extra details
+        because, for me, enough is enough."
+      </p>
+
+      <div class="art-scroll mt-12 flex flex-col items-center gap-3">
+        <span class="text-[9px] tracking-[0.3em] uppercase text-amber-100/40">
+          Explore my sketches
+        </span>
+
+        <div class="w-[1px] h-12 bg-gradient-to-b from-[#D23B7B] to-transparent animate-pulse"></div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- GALLERY SECTION -->
+  <section class="max-w-6xl mx-auto px-5 sm:px-8 py-20">
+
+    <!-- Heading -->
+    <div class="art-gallery-heading flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+
+      <div>
+        <span class="text-[#D23B7B] text-[10px] font-bold tracking-[0.3em] uppercase">
+          Selected Works / 2026
+        </span>
+
+        <h2 class="text-3xl sm:text-4xl font-black mt-2">
+          Little Pieces of <span class="italic text-[#FFE082]">Me.</span>
+        </h2>
+      </div>
+
+      <p class="text-xs text-amber-100/40 max-w-xs leading-relaxed">
+        A collection of sketches, ideas, and moments captured through drawing.
+      </p>
+
+    </div>
+
+
+    <!-- Artwork Grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+
+      <!-- Artwork 01 -->
+      <div class="art-gallery-item group relative aspect-square overflow-hidden rounded-xl bg-[#33363b]">
+
+        <img src="art1.webp" alt="Sketch artwork 01" loading="lazy"
+          class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110" />
+
+        <div
+          class="absolute inset-0 bg-gradient-to-t from-[#212326]/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+        </div>
+
+        <div
+          class="absolute bottom-5 left-5 translate-y-3 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500">
+          <span class="text-[#FFE082] text-[10px] tracking-widest uppercase">
+            Artwork / 01
+          </span>
+          <p class="font-bold text-lg">Sketch No. 01</p>
+        </div>
+
+      </div>
+
+
+      <!-- Artwork 02 -->
+      <div class="art-gallery-item group relative aspect-square overflow-hidden rounded-xl bg-[#33363b]">
+
+        <img src="art2.webp" alt="Sketch artwork 02" loading="lazy"
+          class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110" />
+
+        <div
+          class="absolute inset-0 bg-gradient-to-t from-[#212326]/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+        </div>
+
+        <div
+          class="absolute bottom-5 left-5 translate-y-3 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500">
+          <span class="text-[#FFE082] text-[10px] tracking-widest uppercase">
+            Artwork / 02
+          </span>
+          <p class="font-bold text-lg">Sketch No. 02</p>
+        </div>
+
+      </div>
+
+
+      <!-- Artwork 03 -->
+      <div class="art-gallery-item group relative aspect-square overflow-hidden rounded-xl bg-[#33363b]">
+
+        <img src="art3.webp" alt="Sketch artwork 03" loading="lazy"
+          class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110" />
+
+        <div
+          class="absolute inset-0 bg-gradient-to-t from-[#212326]/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+        </div>
+
+        <div
+          class="absolute bottom-5 left-5 translate-y-3 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500">
+          <span class="text-[#FFE082] text-[10px] tracking-widest uppercase">
+            Artwork / 03
+          </span>
+          <p class="font-bold text-lg">Sketch No. 03</p>
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <!-- Gallery Footer -->
+    <div class="art-gallery-footer text-center mt-16">
+
+      <p class="text-xs italic text-amber-100/40">
+        "Sometimes, unfinished things are already beautiful."
+      </p>
+
+      <div class="w-8 h-[2px] bg-[#D23B7B] mx-auto mt-5"></div>
+
+    </div>
+
+  </section>
+
 </div>

@@ -1,22 +1,102 @@
-<div
-  class="swiper swiper-main my-2 lg:my-5  overflow-hidden bg-[#212326] rounded-3xl max-w-7xl"
+
+<section
   id="anima"
+  class="max-w-7xl mx-auto px-3 sm:px-5 lg:px-8 py-8 lg:py-14"
 >
-  <div class="swiper-wrapper pt-5 mb-3">
-    <div class="swiper-slide" id="pasar"></div>
-    <div class="swiper-slide" id="sp"></div>
-    <div class="swiper-slide" id="bfod"></div>
+  <!-- HEADER -->
+  <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-8 lg:mb-12">
+    <div class="max-w-2xl">
+
+      <h1 class="text-4xl sm:text-5xl lg:text-7xl font-black tracking-tight text-amber-100 leading-[1.05]">
+        Things I've
+        <span class="text-[#D23B7B]">Built.</span>
+      </h1>
+
+      <p class="text-sm sm:text-base text-amber-100/60 leading-relaxed mt-5 max-w-xl">
+        A collection of digital products, experiments, and interactive
+        experiences I've developed through engineering and creative exploration.
+      </p>
+    </div>
+
+    <div class="flex items-center gap-3 text-amber-100/50 text-xs tracking-widest uppercase">
+      <span class="w-2 h-2 rounded-full bg-[#D23B7B] animate-pulse"></span>
+      Portfolio Showcase
+    </div>
   </div>
-  <div
-    class="main-pagination swiper-pagination"
-    style="
-      --swiper-pagination-color: #d23b7b;
-      --swiper-pagination-bullet-inactive-color: #fef3c7;
-    "
-  ></div>
-  <div class="main-prev swiper-button-prev lg:!text-[#D23B7B] !text-transparent"></div>
-  <div class="main-next swiper-button-next lg:!text-[#D23B7B] !text-transparent"></div>
-</div>
 
+  <!-- PROJECT CAROUSEL -->
+  <div class="relative">
+    <div
+      class="swiper swiper-main overflow-hidden rounded-2xl lg:rounded-3xl
+      bg-[#212326] border border-white/10 shadow-2xl"
+    >
+      <div class="swiper-wrapper">
 
+        <!-- 01 SMART RECEIPT -->
+        <div class="swiper-slide" id="smart-receipt"></div>
 
+        <!-- 02 SIDANG PANIC -->
+        <div class="swiper-slide" id="sidang-panic"></div>
+
+        <!-- 03 PASAR 3D -->
+        <div class="swiper-slide" id="pasar"></div>
+
+        <!-- 04 BFOD -->
+        <div class="swiper-slide" id="bfod"></div>
+
+        <!-- 05 QUIZ WITH FRANKK -->
+        <div class="swiper-slide" id="quiz-frankk"></div>
+
+      </div>
+
+      <!-- BOTTOM NAVIGATION -->
+      <div class="relative flex flex-col sm:flex-row items-center justify-between gap-5 px-5 sm:px-8 lg:px-10 py-6 border-t border-white/10">
+        <div class="flex items-center gap-3">
+          <span class="text-[#D23B7B] text-xs font-bold tracking-[0.2em] uppercase">
+            Explore Projects
+          </span>
+          <span class="w-10 h-[1px] bg-white/20"></span>
+          <span class="text-amber-100/40 text-xs">
+            Swipe or navigate
+          </span>
+        </div>
+
+        <div class="flex items-center gap-5">
+          <div class="main-pagination !static !w-fit flex items-center gap-1"></div>
+
+          <div class="flex items-center gap-2">
+            <button
+              type="button"
+              class="main-prev !static !m-0 !w-11 !h-11
+              !rounded-full !border !border-white/15
+              !text-amber-100 hover:!bg-[#D23B7B]
+              hover:!border-[#D23B7B] transition-all
+              after:!text-sm after:!font-bold"
+              aria-label="Previous project"
+            ></button>
+
+            <button
+              type="button"
+              class="main-next !static !m-0 !w-11 !h-11
+              !rounded-full !border !border-white/15
+              !text-amber-100 hover:!bg-[#D23B7B]
+              hover:!border-[#D23B7B] transition-all
+              after:!text-sm after:!font-bold"
+              aria-label="Next project"
+            ></button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- DECORATIVE BACKGROUND -->
+    <div class="absolute -z-10 -top-8 -right-8 w-40 h-40 bg-[#D23B7B]/10 blur-[90px] rounded-full"></div>
+    <div class="absolute -z-10 -bottom-8 -left-8 w-40 h-40 bg-purple-500/10 blur-[90px] rounded-full"></div>
+  </div>
+
+  <!-- FOOTER NOTE -->
+  <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mt-8 text-[10px] sm:text-xs text-amber-100/30 uppercase tracking-[0.2em]">
+    <span>Designed & Developed with curiosity</span>
+    <span>© 2025 — Personal Portfolio</span>
+  </div>
+</section>
